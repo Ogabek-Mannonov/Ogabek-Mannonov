@@ -72,7 +72,7 @@ REST API for quiz application • Collaborative project
 ---
 
 ## 📫 Contact
-- 📧 Email: **mannonovogabek270@gmail.com**
+- 📧 Email: **ogabekmannonovv@gmail.com**
 - 💼 LinkedIn: https://linkedin.com/in/ogabek-m
 - 🐙 GitHub: https://github.com/Ogabek-Mannonov
 
